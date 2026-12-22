@@ -9,11 +9,11 @@ Tech enthusiast since I was a kid. Senior Python engineer with 15+ years buildin
 ## 📝 Latest from my blog
 
 <!-- BLOG-POST-LIST:START -->
-- [IKEA Kallsup in Home Assistant: from €5 Bluetooth speaker to voice assistant](/en/ikea-kallsup-home-assistant)
-- [natbox.io: NAT VPS from $1/month](/en/natbox-vps-barato)
-- [Flashing a Boyue Likebook to Android 8.1 on Linux with a 6-byte ELF patch](/en/likebook-android-8-linux-patch)
-- [usb-rea: generating a Linux driver for a USB gadget that only ships a Windows app](/en/usb-rea-driver-linux)
-- [todo-fp-map, or Spain&#39;s vocational training cycles on a map with SQLite in the browser](/en/todo-fp-map)
+- [IKEA Kallsup in Home Assistant: from €5 Bluetooth speaker to voice assistant](https://pablocaro.es/en/ikea-kallsup-home-assistant)
+- [natbox.io: NAT VPS from $1/month](https://pablocaro.es/en/natbox-vps-barato)
+- [Flashing a Boyue Likebook to Android 8.1 on Linux with a 6-byte ELF patch](https://pablocaro.es/en/likebook-android-8-linux-patch)
+- [usb-rea: generating a Linux driver for a USB gadget that only ships a Windows app](https://pablocaro.es/en/usb-rea-driver-linux)
+- [todo-fp-map, or Spain&#39;s vocational training cycles on a map with SQLite in the browser](https://pablocaro.es/en/todo-fp-map)
 <!-- BLOG-POST-LIST:END -->
 
 ---
