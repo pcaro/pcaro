@@ -9,11 +9,11 @@ Tech enthusiast since I was a kid. Senior Python engineer with 15+ years buildin
 ## 📝 Latest from my blog
 
 <!-- BLOG-POST-LIST:START -->
-- [Pocket ID: passkey-only SSO for self-hosted apps &lpar;plus an app launcher&rpar;](https://pablocaro.es/en/pocket-id-oidc-passkeys)
-- [model-capabilities: domain tiers for AI models on top of models.dev](https://pablocaro.es/en/model-capabilities-prime-radiant)
-- [IKEA Kallsup in Home Assistant: from €5 Bluetooth speaker to voice assistant](https://pablocaro.es/en/ikea-kallsup-home-assistant)
-- [natbox.io: NAT VPS from $1/month](https://pablocaro.es/en/natbox-vps-barato)
-- [Flashing a Boyue Likebook to Android 8.1 on Linux with a 6-byte ELF patch](https://pablocaro.es/en/likebook-android-8-linux-patch)
+- [Pocket ID: passkey-only SSO for self-hosted apps &lpar;plus an app launcher&rpar;](/en/pocket-id-oidc-passkeys)
+- [model-capabilities: domain tiers for AI models on top of models.dev](/en/model-capabilities-prime-radiant)
+- [IKEA Kallsup in Home Assistant: from €5 Bluetooth speaker to voice assistant](/en/ikea-kallsup-home-assistant)
+- [natbox.io: NAT VPS from $1/month](/en/natbox-vps-barato)
+- [Flashing a Boyue Likebook to Android 8.1 on Linux with a 6-byte ELF patch](/en/likebook-android-8-linux-patch)
 <!-- BLOG-POST-LIST:END -->
 
 ---
